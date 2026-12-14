@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T17:17:56Z",
- "total_channels": 14,
+ "updated_at": "2026-12-14T22:46:12Z",
+ "total_channels": 13,
  "groups": [
   {
    "id": "futbol-argentina",
@@ -14,7 +14,7 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",
      "quality": "1080p",
      "group": "Futbol Argentino",
-     "checked": 1797263664,
+     "checked": 1797288354,
      "alternates": [
       "http://noatv.xyz:8080/live/999777/999777/9155.m3u8"
      ]
@@ -27,7 +27,7 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png",
      "quality": "720p",
      "group": "Futbol Argentino",
-     "checked": 1797262526,
+     "checked": 1797288354,
      "alternates": [
       "http://190.60.46.228:8888/play/a04r/index.m3u8",
       "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8"
@@ -41,18 +41,7 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",
      "quality": "1080p",
      "group": "Futbol Argentino",
-     "checked": 1797262512,
-     "alternates": []
-    },
-    {
-     "id": "tycsportsusa.ar",
-     "verified_video": true,
-     "name": "TyC Sports USA",
-     "url": "http://45.170.130.224:8000/play/a020/index.m3u8",
-     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",
-     "quality": "",
-     "group": "Futbol Argentino",
-     "checked": 1797262512,
+     "checked": 1797288355,
      "alternates": []
     }
    ]
@@ -69,7 +58,7 @@
      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",
      "quality": "1080p",
      "group": "NBA",
-     "checked": 1797262519,
+     "checked": 1797288355,
      "alternates": []
     },
     {
@@ -80,7 +69,7 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Antena_Play_Logo_%282022-present%29.svg/500px-Antena_Play_Logo_%282022-present%29.svg.png",
      "quality": "720p",
      "group": "NBA",
-     "checked": 1797262513,
+     "checked": 1797288357,
      "alternates": []
     },
     {
@@ -91,7 +80,7 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
      "quality": "1080p",
      "group": "NBA",
-     "checked": 1797262515,
+     "checked": 1797288361,
      "alternates": []
     },
     {
@@ -102,7 +91,7 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
      "quality": "1080p",
      "group": "NBA",
-     "checked": 1797262516,
+     "checked": 1797288360,
      "alternates": []
     },
     {
@@ -113,7 +102,7 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
      "quality": "1080p",
      "group": "NBA",
-     "checked": 1797262517,
+     "checked": 1797288360,
      "alternates": []
     },
     {
@@ -124,7 +113,7 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png",
      "quality": "1080p",
      "group": "NBA",
-     "checked": 1797262517,
+     "checked": 1797288360,
      "alternates": []
     },
     {
@@ -135,7 +124,7 @@
      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
      "quality": "1080p",
      "group": "NBA",
-     "checked": 1797262517,
+     "checked": 1797288362,
      "alternates": []
     },
     {
@@ -146,7 +135,7 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
      "quality": "1080p",
      "group": "NBA",
-     "checked": 1797262518,
+     "checked": 1797288364,
      "alternates": []
     },
     {
@@ -157,7 +146,7 @@
      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",
      "quality": "1080p",
      "group": "NBA",
-     "checked": 1797263664,
+     "checked": 1797288354,
      "alternates": [
       "http://noatv.xyz:8080/live/999777/999777/9155.m3u8"
      ]
@@ -170,7 +159,7 @@
      "logo": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
      "quality": "720p",
      "group": "NBA",
-     "checked": 1797262522,
+     "checked": 1797288367,
      "alternates": []
     },
     {
@@ -181,7 +170,7 @@
      "logo": "https://i.imgur.com/00tsvjE.png",
      "quality": "720p",
      "group": "NBA",
-     "checked": 1797262515,
+     "checked": 1797288360,
      "alternates": []
     }
    ]
